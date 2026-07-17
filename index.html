@@ -21,12 +21,14 @@
 <body>
     <canvas id="Canvams" style="left:11.5vw;width:87vw; height:96.7vh; position: absolute; border: 2px solid black; border-radius: 10px;"></canvas>
     <div class="properties">
-        <p id="size">Pen Size: 5</p>
+        <p id="size">Pen Size: 1</p>
         
         <div>
             <label for="pen">Pen color</label>
             <input type="color" id="pen" name="pen" value="#000000" />
         </div>
+
+        <p>Brush Type:</p>
     </div>
     <script>
         const canvas = document.getElementById('Canvams');
@@ -39,7 +41,7 @@
         let scale = 1;
         let offsetx = 0;
         let offsety = 0;
-        let man = 5;
+        let man = 1;
         let currantcolor = '#000000';
         function resizesss() {
             const rect = canvas.getBoundingClientRect();
@@ -47,7 +49,7 @@
             canvas.height = rect.height;
             ctx.setTransform(scale, 0, 0, scale, offsetx, offsety);
             ctx.strokeStyle = currantcolor;
-            ctx.lineWidth = 5;
+            ctx.lineWidth = -10;
             ctx.lineCap = 'round';
             ctx.lineJoin = 'round';
         }
